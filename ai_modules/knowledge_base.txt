@@ -1,0 +1,22 @@
+Pregunta: ¿Qué es Facturae?
+Respuesta: Facturae es el formato oficial de factura electrónica en España. Es un fichero XML que sigue un esquema definido por el gobierno para garantizar la interoperabilidad entre sistemas.
+
+---
+
+Pregunta: ¿Es obligatorio usar Facturae?
+Respuesta: El uso de Facturae es obligatorio para las facturas dirigidas a las Administraciones Públicas en España. Para transacciones entre empresas (B2B), su uso será obligatorio con la nueva ley "Crea y Crece", aunque se recomienda su adopción progresiva.
+
+---
+
+Pregunta: ¿Qué es la firma electrónica XAdES?
+Respuesta: XAdES (XML Advanced Electronic Signatures) es un estándar de firma electrónica para documentos XML. La firma XAdES-BES, utilizada en Facturae, asegura la integridad y autenticidad del contenido de la factura, garantizando que no ha sido alterada desde su firma.
+
+---
+
+Pregunta: ¿Qué es Verifactu?
+Respuesta: Verifactu es un sistema de emisión de facturas verificables que exige la Agencia Tributaria española. Implica que cada factura generada por un software debe incluir un código QR y estar encadenada con la factura anterior mediante un hash, creando un registro inalterable.
+
+---
+
+Pregunta: ¿Necesito un certificado digital para firmar facturas?
+Respuesta: Sí, para firmar una Facturae necesitas un certificado digital reconocido, como el que emite la Fábrica Nacional de Moneda y Timbre (FNMT). Este certificado identifica de forma única al emisor de la factura.
